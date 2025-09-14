@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="1080dp"
+    android:height="1920dp"
+    android:viewportWidth="1080"
+    android:viewportHeight="1920">
+
+    <!-- Base background -->
+    <path
+        android:fillColor="#00FFFFFF"
+        android:pathData="M0,0h1080v1920h-1080z" />
+
+    <!-- Modern Elegant Geometric Pattern -->
+
+    <!-- Large flowing curves -->
+    <path
+        android:strokeColor="#332E2E2E"
+        android:strokeWidth="8"
+        android:fillColor="#00000000"
+        android:pathData="M200,400 Q400,200 600,400 Q800,600 1000,400" />
+
+    <path
+        android:strokeColor="#332E2E2E"
+        android:strokeWidth="6"
+        android:fillColor="#00000000"
+        android:pathData="M100,800 Q300,600 500,800 Q700,1000 900,800" />
+
+    <path
+        android:strokeColor="#332E2E2E"
+        android:strokeWidth="8"
+        android:fillColor="#00000000"
+        android:pathData="M150,1200 Q350,1000 550,1200 Q750,1400 950,1200" />
+
+    <!-- Intersecting circles -->
+    <path
+        android:strokeColor="#262E2E2E"
+        android:strokeWidth="4"
+        android:fillColor="#00000000"
+        android:pathData="M300,600 L300,400 L500,400 L500,600 L300,600 Z" />
+
+    <path
+        android:strokeColor="#262E2E2E"
+        android:strokeWidth="4"
+        android:fillColor="#00000000"
+        android:pathData="M600,600 L600,400 L800,400 L800,600 L600,600 Z" />
+
+    <path
+        android:strokeColor="#262E2E2E"
+        android:strokeWidth="4"
+        android:fillColor="#00000000"
+        android:pathData="M450,850 L450,650 L650,650 L650,850 L450,850 Z" />
+
+    <!-- Decorative corner elements -->
+    <path
+        android:fillColor="#1A2E2E2E"
+        android:pathData="M50,50 L100,50 L100,100 L50,100 Z" />
+
+    <path
+        android:fillColor="#1A2E2E2E"
+        android:pathData="M980,50 L1030,50 L1030,100 L980,100 Z" />
+
+    <path
+        android:fillColor="#1A2E2E2E"
+        android:pathData="M50,1820 L100,1820 L100,1870 L50,1870 Z" />
+
+    <path
+        android:fillColor="#1A2E2E2E"
+        android:pathData="M980,1820 L1030,1820 L1030,1870 L980,1870 Z" />
+
+    <!-- Central geometric motif -->
+    <path
+        android:fillColor="#4D2E2E2E"
+        android:pathData="M520,950 L560,910 L600,950 L640,910 L680,950 L640,990 L600,950 L560,990 L520,950 Z" />
+
+    <!-- Flowing diagonal elements -->
+    <path
+        android:strokeColor="#332E2E2E"
+        android:strokeWidth="3"
+        android:fillColor="#00000000"
+        android:pathData="M100,100 L300,300 M300,100 L500,300 M500,100 L700,300 M700,100 L900,300" />
+
+    <path
+        android:strokeColor="#332E2E2E"
+        android:strokeWidth="3"
+        android:fillColor="#00000000"
+        android:pathData="M100,1800 L300,1600 M300,1800 L500,1600 M500,1800 L700,1600 M700,1800 L900,1600" />
+
+    <!-- Subtle geometric grid -->
+    <path
+        android:strokeColor="#1A2E2E2E"
+        android:strokeWidth="1"
+        android:fillColor="#00000000"
+        android:pathData="M0,600 L1080,600 M0,900 L1080,900 M0,1200 L1080,1200 M0,1500 L1080,1500" />
+
+    <path
+        android:strokeColor="#1A2E2E2E"
+        android:strokeWidth="1"
+        android:fillColor="#00000000"
+        android:pathData="M180,0 L180,1920 M360,0 L360,1920 M720,0 L720,1920 M900,0 L900,1920" />
+
+    <!-- Elegant circular elements -->
+    <path
+        android:strokeColor="#262E2E2E"
+        android:strokeWidth="2"
+        android:fillColor="#00000000"
+        android:pathData="M150,300 L200,250 L250,300 L200,350 Z" />
+
+    <path
+        android:strokeColor="#262E2E2E"
+        android:pathData="M850,300 L900,250 L950,300 L900,350 Z" />
+
+    <path
+        android:strokeColor="#262E2E2E"
+        android:strokeWidth="2"
+        android:fillColor="#00000000"
+        android:pathData="M150,1600 L200,1550 L250,1600 L200,1650 Z" />
+
+    <path
+        android:strokeColor="#262E2E2E"
+        android:strokeWidth="2"
+        android:fillColor="#00000000"
+        android:pathData="M850,1600 L900,1550 L950,1600 L900,1650 Z" />
+
+</vector>

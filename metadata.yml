@@ -1,0 +1,42 @@
+Categories:
+  - Religion
+License: GPL-3.0-only
+WebSite: https://github.com/yourusername/autosilent
+SourceCode: https://github.com/yourusername/autosilent
+IssueTracker: https://github.com/yourusername/autosilent/issues
+Changelog: https://github.com/yourusername/autosilent/releases
+
+AutoName: Auto Silent
+
+RepoType: git
+Repo: https://github.com/yourusername/autosilent.git
+
+Builds:
+  - versionName: 1.0
+    versionCode: 1
+    commit: v1.0
+    subdir: app
+    gradle:
+      - yes
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: 1.0
+CurrentVersionCode: 1
+
+Description: |
+  Auto Silent is an Android application that automatically silences your phone during Islamic prayer times, helping you maintain focus and respect during Salah.
+
+  Features:
+  * Automatic silent mode during prayer times
+  * Custom prayer period scheduling
+  * Beautiful Islamic UI with multiple themes
+  * Do Not Disturb integration
+  * Boot persistence for schedules
+
+  This app helps Muslims maintain proper etiquette during prayer times by automatically managing phone audio settings.
+
+Repo:
+  type: git
+  url: https://github.com/yourusername/autosilent.git
+  branch: main

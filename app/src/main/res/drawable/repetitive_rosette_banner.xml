@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="1080dp"
+    android:height="200dp"
+    android:viewportWidth="1080"
+    android:viewportHeight="200">
+
+    <!-- Base background for the banner -->
+    <path
+        android:fillColor="#00FFFFFF"
+        android:pathData="M0,0h1080v200h-1080z" />
+
+    <!-- Modern Elegant Banner Pattern -->
+
+    <!-- Flowing curves across the banner -->
+    <path
+        android:strokeColor="#332E2E2E"
+        android:strokeWidth="4"
+        android:fillColor="#00000000"
+        android:pathData="M50,100 Q150,50 250,100 Q350,150 450,100 Q550,50 650,100 Q750,150 850,100 Q950,50 1050,100" />
+
+    <!-- Decorative geometric elements -->
+    <path
+        android:fillColor="#262E2E2E"
+        android:pathData="M150,80 L170,60 L190,80 L170,100 Z" />
+
+    <path
+        android:fillColor="#262E2E2E"
+        android:pathData="M350,80 L370,60 L390,80 L370,100 Z" />
+
+    <path
+        android:fillColor="#262E2E2E"
+        android:pathData="M550,80 L570,60 L590,80 L570,100 Z" />
+
+    <path
+        android:fillColor="#262E2E2E"
+        android:pathData="M750,80 L770,60 L790,80 L770,100 Z" />
+
+    <path
+        android:fillColor="#262E2E2E"
+        android:pathData="M950,80 L970,60 L990,80 L970,100 Z" />
+
+    <!-- Central elegant motif -->
+    <path
+        android:fillColor="#4D2E2E2E"
+        android:pathData="M520,120 L540,100 L560,120 L580,100 L600,120 L580,140 L560,120 L540,140 L520,120 Z" />
+
+    <!-- Decorative border lines -->
+    <path
+        android:strokeColor="#1A2E2E2E"
+        android:strokeWidth="2"
+        android:fillColor="#00000000"
+        android:pathData="M0,0 L1080,0 L1080,200 L0,200 Z" />
+
+    <!-- Subtle inner border -->
+    <path
+        android:strokeColor="#0D2E2E2E"
+        android:strokeWidth="1"
+        android:fillColor="#00000000"
+        android:pathData="M10,10 L1070,10 L1070,190 L10,190 Z" />
+
+</vector>
