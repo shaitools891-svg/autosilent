@@ -115,4 +115,4 @@ If you have any questions or issues:
 
 ---
 
-**Note**: This app is designed to help Muslims maintain focus during prayer times. Please ensure your prayer times are set accurately according to your local Islamic calendar.
+**Note**: This app is designed to help Muslims maintain focus during prayer times. Please ensure your prayer times are set accurately according to your local Islamic calendar.# autosilent
